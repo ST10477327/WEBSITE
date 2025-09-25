@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Get a quote for Empowering the Nation courses. Multi-course discounts apply automatically." />
+  <title>Empowering the Nation | Get a Quote</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">
+      <a href="index.html"><span class="logo-mark">EN</span><span class="logo-text">Empowering the Nation</span></a>
+    </div>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="courses.html">Courses</a>
+      <a href="quote.html" class="active">Get a Quote</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-intro">
+      <h1>Quote Calculator</h1>
+      <p>Select one or more courses. Discounts are applied automatically.</p>
+    </section>
+
+    <form id="quoteForm" class="quote-form" onsubmit="return false" aria-describedby="discountNote">
+      <fieldset>
+        <legend>Your details</legend>
+        <label>
+          Full Name
+          <input type="text" id="name" placeholder="e.g. Precious Radebe" required />
+        </label>
+        <label>
+          Email
+          <input type="email" id="email" placeholder="you@example.com" required />
+        </label>
+        <label>
+          Phone
+          <input type="tel" id="phone" placeholder="082 000 0000" />
+        </label>
+        <label>
+          Are you an Employer or Employee?
+          <select id="role">
+            <option value="Employer">Employer</option>
+            <option value="Employee">Employee</option>
+          </select>
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Choose courses</legend>
+
+        <!-- Six-month (R1500) -->
+        <label class="chk">
+          <input type="checkbox" name="course" value="First Aid" data-fee="1500"> First Aid (R1500)
+        </label>
+        <label class="chk">
+          <input type="checkbox" name="course" value="Sewing" data-fee="1500"> Sewing (R1500)
+        </label>
+        <label class="chk">
+          <input type="checkbox" name="course" value="Landscaping" data-fee="1500"> Landscaping (R1500)
+        </label>
+        <label class="chk">
+          <input type="checkbox" name="course" value="Life Skills" data-fee="1500"> Life Skills (R1500)
+        </label>
+
+        <!-- Short (R750) -->
+        <label class="chk">
+          <input type="checkbox" name="course" value="Child Minding" data-fee="750"> Child Minding (R750)
+        </label>
+        <label class="chk">
+          <input type="checkbox" name="course" value="Cooking" data-fee="750"> Cooking (R750)
+        </label>
+        <label class="chk">
+          <input type="checkbox" name="course" value="Garden Maintenance" data-fee="750"> Garden Maintenance (R750)
+        </label>
+      </fieldset>
+
+      <p id="discountNote" class="note">
+        Discounts: 1 course = 0%, 2 courses = 5%, 3 courses = 10%, 4+ courses = 15%.
+      </p>
+
+      <div class="totals">
+        <div><span>Selected Courses:</span> <strong id="courseCount">0</strong></div>
+        <div><span>Subtotal:</span> <strong id="subtotal">R0</strong></div>
+        <div><span>Discount:</span> <strong id="discount">0%</strong></div>
+        <div><span>Total:</span> <strong id="total">R0</strong></div>
+      </div>
+
+      <div class="form-actions">
+        <button class="btn" id="calcBtn" type="button">Calculate</button>
+        <button class="btn btn-outline" id="saveBtn" type="button">Save Quote</button>
+        <a class="btn-link" href="contact.html">Need help? Contact us</a>
+      </div>
+    </form>
+
+    <section class="saved-quote" aria-live="polite">
+      <h2>Saved Quote (on this device)</h2>
+      <pre id="savedOutput" class="code-box">No quote saved yet.</pre>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Empowering the Nation.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Contact Empowering the Nation for course information and quotes." />
+  <title>Empowering the Nation | Contact</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">
+      <a href="index.html"><span class="logo-mark">EN</span><span class="logo-text">Empowering the Nation</span></a>
+    </div>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="courses.html">Courses</a>
+      <a href="quote.html">Get a Quote</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-intro">
+      <h1>Contact Us</h1>
+      <p>Have questions? Send us a message and we’ll respond soon.</p>
+    </section>
+
+    <form class="contact-form" action="mailto:info@empoweringthenation.co.za" method="post" enctype="text/plain">
+      <label>
+        Full Name
+        <input type="text" name="name" placeholder="Your name" required />
+      </label>
+      <label>
+        Email
+        <input type="email" name="email" placeholder="you@example.com" required />
+      </label>
+      <label>
+        Subject
+        <input type="text" name="subject" placeholder="Course info / Quote / Other" />
+      </label>
+      <label>
+        Message
+        <textarea name="message" rows="6" placeholder="Type your message here..." required></textarea>
+      </label>
+      <button class="btn" type="submit">Send</button>
+    </form>
+
+    <section class="contact-info">
+      <h2>Address</h2>
+      <p>Johannesburg, South Africa</p>
+      <p><strong>Email:</strong> info@empoweringthenation.co.za</p>
+      <p><strong>Phone:</strong> 010 000 0000</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Empowering the Nation.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
